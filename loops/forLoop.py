@@ -301,20 +301,28 @@
   
 #   print()
 
-# Count positive and negative numbers from the list
-numbers = [10, -5, 20, -8, 0, 15, -3]
-positiveCounter=0
-negativeCounter=0
-zeroCounter=0
-for i in numbers:
-  if i>0:
-    positiveCounter+=1
-  elif i<0:
-    negativeCounter+=1
-  else:
-    zeroCounter+=1
+# # Count positive and negative numbers from the list
+# numbers = [10, -5, 20, -8, 0, 15, -3]
+# positiveCounter=0
+# negativeCounter=0
+# zeroCounter=0
+# for i in numbers:
+#   if i>0:
+#     positiveCounter+=1
+#   elif i<0:
+#     negativeCounter+=1
+#   else:
+#     zeroCounter+=1
 
-print(positiveCounter)
-print(negativeCounter)
-print(zeroCounter)
+# print(positiveCounter)
+# print(negativeCounter)
+# print(zeroCounter)
 
+# # Find duplicate elements in a list :-
+# numbers = [10, 20, 30, 20, 40, 10, 50]
+# for i in range(len(numbers)):
+#   for j in range(len(numbers)):
+#     if i<j and numbers[i]==numbers[j]:
+#       print(f"{numbers[i]}is duplicate at {j} position.")
+
+    
