@@ -301,5 +301,20 @@
   
 #   print()
 
+# Count positive and negative numbers from the list
+numbers = [10, -5, 20, -8, 0, 15, -3]
+positiveCounter=0
+negativeCounter=0
+zeroCounter=0
+for i in numbers:
+  if i>0:
+    positiveCounter+=1
+  elif i<0:
+    negativeCounter+=1
+  else:
+    zeroCounter+=1
 
+print(positiveCounter)
+print(negativeCounter)
+print(zeroCounter)
 
