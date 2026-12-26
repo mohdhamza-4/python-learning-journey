@@ -325,4 +325,20 @@
 #     if i<j and numbers[i]==numbers[j]:
 #       print(f"{numbers[i]}is duplicate at {j} position.")
 
+# Count Duplicate elements in a list :-
+
+numbers = [10, 20, 30, 20, 40, 10, 50, 20, 10]
+seen=set()
+for i in range(len(numbers)):
+  if numbers[i] not in seen:
+    count=0
+    for j in range(len(numbers)):
+      if  numbers[i]==numbers[j]:
+        count+=1
+
+    seen.add(numbers[i])
+
+    if count>1:
+      print(f"{numbers[i]} is {count} times in a list.")
+
     
