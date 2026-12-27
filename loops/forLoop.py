@@ -344,3 +344,17 @@
 #     elif count ==1 :
 #       print(f"{numbers[i]} is {count} times")
 
+# Find the frequency of every element in a list.
+numbers = [5, 2, 5, 3, 2, 5, 4, 3, 2]
+seen=set()
+for i in range(len(numbers)):
+  if numbers[i] not in seen:
+    count=0
+    for j in range(len(numbers)):
+      if numbers[i]==numbers[j]:
+        count+=1
+
+    seen.add(numbers[i])
+
+    print(f"{numbers[i]} is {count} times.")
+
