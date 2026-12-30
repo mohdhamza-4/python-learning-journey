@@ -344,17 +344,48 @@
 #     elif count ==1 :
 #       print(f"{numbers[i]} is {count} times")
 
-# Find the frequency of every element in a list.
+# # Find the frequency of every element in a list.
+# numbers = [5, 2, 5, 3, 2, 5, 4, 3, 2]
+# seen=set()
+# for i in range(len(numbers)):
+#   if numbers[i] not in seen:
+#     count=0
+#     for j in range(len(numbers)):
+#       if numbers[i]==numbers[j]:
+#         count+=1
+
+#     seen.add(numbers[i])
+
+#     print(f"{numbers[i]} is {count} times.")
+
+
+
+# Second Most Frequent Element:-
 numbers = [5, 2, 5, 3, 2, 5, 4, 3, 2]
-seen=set()
+frequency={}
 for i in range(len(numbers)):
-  if numbers[i] not in seen:
+  if numbers[i] not in frequency:
     count=0
     for j in range(len(numbers)):
       if numbers[i]==numbers[j]:
         count+=1
+    frequency[numbers[i]]=count
 
-    seen.add(numbers[i])
+print(frequency)
 
-    print(f"{numbers[i]} is {count} times.")
 
+largest=0
+second_larest=None
+for value in frequency.values():
+  if value>largest:
+    second_larest=largest
+    largest=value
+  elif second_larest is None or value>second_larest:
+    second_larest=value
+print(largest)  
+print(second_larest)  
+
+    
+
+
+    
