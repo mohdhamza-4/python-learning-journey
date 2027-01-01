@@ -384,6 +384,14 @@ for value in frequency.values():
     second_larest=value
 print(largest)  
 print(second_larest)  
+# second largest value:-
+if second_larest is not None:
+  for key,value in frequency.items():
+    if value==second_larest:
+      print(f"{key} appears {value} times.")
+  else :
+    print("second largest value does not exist")
+
 
     
 
